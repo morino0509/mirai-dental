@@ -5,10 +5,10 @@
 
 $(function () {
   $('.first-view-slider').slick({
-    fade: true,              // ← フェード切り替え
-    speed: 2500,             // 切り替え時間（ゆっくり）
+    fade: true,
+    speed: 2500,
     autoplay: true,
-    autoplaySpeed: 6000,     // 表示時間
+    autoplaySpeed: 6000,
     arrows: false,
     dots: false,
     pauseOnHover: false
