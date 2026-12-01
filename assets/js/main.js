@@ -159,14 +159,14 @@ $("#g-nav a").click(function () {//ナビゲーションのリンクがクリッ
 
 
 $('.slider1, .slider2').slick({
-  arrows: false,//左右の矢印はなし
-  autoplay: true,//自動的に動き出すか。初期値はfalse。
-  autoplaySpeed: 0,//自動的に動き出す待ち時間。初期値は3000ですが今回の見せ方では0
-  speed: 10000,//スライドのスピード。初期値は300。
-  infinite: true,//スライドをループさせるかどうか。初期値はtrue。
-  pauseOnHover: false,//オンマウスでスライドを一時停止させるかどうか。初期値はtrue。
-  pauseOnFocus: false,//フォーカスした際にスライドを一時停止させるかどうか。初期値はtrue。
-  cssEase: 'linear',//動き方。初期値はeaseですが、スムースな動きで見せたいのでlinear
+  arrows: false,
+  autoplay: true,
+  autoplaySpeed: 0,
+  speed: 15000,
+  infinite: true,
+  pauseOnHover: false,
+  pauseOnFocus: false,
+  cssEase: 'linear',
   variableWidth: true,
 });
 
@@ -259,10 +259,10 @@ window.addEventListener("load", function () {
 
   setTimeout(function () {
 
-      // 画像表示
+
       slider.classList.add("show");
 
-      // 白背景を消す
+
       loading.classList.add("fade-out");
 
   }, 1500);
@@ -270,21 +270,3 @@ window.addEventListener("load", function () {
 });
 
 
-
-
-// window.addEventListener("load", function () {
-
-//   const loading = document.getElementById("loading");
-//   const slider = document.querySelector(".first-view-slider");
-//   const copy = document.querySelector(".first-view-copy");
-
-//   setTimeout(function () {
-
-//       slider.classList.add("show");
-//       copy.classList.add("show");
-
-//       loading.classList.add("fade-out");
-
-//   }, 1500);
-
-// });
